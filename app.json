@@ -1,11 +1,14 @@
 {
   "expo": {
     "name": "Afree Auto",
-    "slug": "afree-auto",
-    "version": "1.0.0",
-    "orientation": "portrait",
-    "userInterfaceStyle": "dark",
-    "android": {
+  "slug": "afree-auto",
+  "version": "1.0.0",
+  "orientation": "portrait",
+  "userInterfaceStyle": "dark",
+  "splash": {
+    "backgroundColor": "#121212"
+  },
+  "android": {
       "package": "com.afreeauto.bot",
       "versionCode": 1,
       "adaptiveIcon": {
